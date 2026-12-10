@@ -18,25 +18,20 @@ int buscarPlaca(char placas[][8], int total, char busca[]) {
 
 int main() {
 
-    // Matrizes para armazenar textos
-    char placas[MAX][8];
-    char marcas[MAX][30];
-    char modelos[MAX][30];
-    char cores[MAX][20];
-    char proprietarios[MAX][60];
+   printf("\n====================================\n");
+        printf(" SISTEMA DE CADASTRO DE VEICULOS\n");
+        printf("====================================\n");
+        printf("1 - Cadastrar veiculo\n");
+        printf("2 - Listar veiculos\n");
+        printf("3 - Buscar pela placa\n");
+        printf("4 - Atualizar cadastro\n");
+        printf("5 - Remover veiculo\n");
+        printf("6 - Relatorio geral\n");
+        printf("0 - Sair\n");
 
-    // Vetor para armazenar os anos
-    int anos[MAX];
+        printf("\nEscolha uma opcao: ");
+        scanf("%d", &opcao);
 
-    // Variaveis auxiliares
-    int total = 0;
-    int opcao, i, posicao;
-    int antigos, recentes;
-
-    char busca[8];
-
-    // Menu principal
-    do {
 
         printf("\n====================================\n");
         printf(" SISTEMA DE CADASTRO DE VEICULOS\n");
