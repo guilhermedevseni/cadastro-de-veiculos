@@ -29,7 +29,7 @@ int main() {
         printf("6 - Relatorio geral\n");
         printf("0 - Sair\n");
 
-        printf("\nEscolha uma opcao: ");
+        printf("\nSelecione uma opcao: ");
         scanf("%d", &opcao);
 
 
@@ -44,7 +44,7 @@ int main() {
         printf("6 - Relatorio geral\n");
         printf("0 - Sair\n");
 
-        printf("\nEscolha uma opcao: ");
+        printf("\nSelecione uma opcao: ");
         scanf("%d", &opcao);
 
         switch (opcao) {
