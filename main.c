@@ -3,7 +3,7 @@
 
 #define MAX 50
 
-// Funcao para buscar um veiculo pela placa
+// FUNÇÃO PARA BUSCAR VEICULO POR PLACA
 int buscarPlaca(char placas[][8], int total, char busca[]) {
     int i;
 
@@ -80,7 +80,7 @@ int main() {
                 printf("Ano: ");
                 scanf("%d", &anos[total]);
 
-                // Validacao do ano
+                // VALIDAR POR ANO
                 while (anos[total] < 1886 ||
                        anos[total] > 2027) {
 
@@ -211,7 +211,7 @@ int main() {
 
                 if (posicao != -1) {
 
-                    // Desloca os cadastros uma posicao
+                    // DESLOCAMENTO DOS CADASTROS POR UMA POSIÇÃO
                     for (i = posicao; i < total - 1; i++) {
 
                         strcpy(placas[i], placas[i + 1]);
@@ -274,7 +274,7 @@ int main() {
             default:
 
                 printf("\nOpcao invalida!\n");
-        }//atividade
+        }//ATIVIDADE
 
     } while (opcao != 0);
 
