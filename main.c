@@ -274,7 +274,7 @@ int main() {
             default:
 
                 printf("\nOpcao invalida!\n");
-        }
+        }//
 
     } while (opcao != 0);
 
