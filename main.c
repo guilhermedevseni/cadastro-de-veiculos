@@ -274,7 +274,7 @@ int main() {
             default:
 
                 printf("\nOpcao invalida!\n");
-        }//
+        }//atividade
 
     } while (opcao != 0);
 
