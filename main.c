@@ -3,7 +3,7 @@
 
 #define MAX 50
 
-// FUNÇÃO PARA BUSCAR VEICULO POR PLACA
+// Funcao para buscar um veiculo pela placa
 int buscarPlaca(char placas[][8], int total, char busca[]) {
     int i;
 
@@ -18,20 +18,25 @@ int buscarPlaca(char placas[][8], int total, char busca[]) {
 
 int main() {
 
-   printf("\n====================================\n");
-        printf(" SISTEMA DE CADASTRO DE VEICULOS\n");
-        printf("====================================\n");
-        printf("1 - Cadastrar veiculo\n");
-        printf("2 - Listar veiculos\n");
-        printf("3 - Buscar pela placa\n");
-        printf("4 - Atualizar cadastro\n");
-        printf("5 - Remover veiculo\n");
-        printf("6 - Relatorio geral\n");
-        printf("0 - Sair\n");
+    // Matrizes para armazenar textos
+    char placas[MAX][8];
+    char marcas[MAX][30];
+    char modelos[MAX][30];
+    char cores[MAX][20];
+    char proprietarios[MAX][60];
 
-        printf("\nEscolha uma opcao: ");
-        scanf("%d", &opcao);
+    // Vetor para armazenar os anos
+    int anos[MAX];
 
+    // Variaveis auxiliares
+    int total = 0;
+    int opcao, i, posicao;
+    int antigos, recentes;
+
+    char busca[8];
+
+    // Menu principal
+    do {
 
         printf("\n====================================\n");
         printf(" SISTEMA DE CADASTRO DE VEICULOS\n");
@@ -80,7 +85,7 @@ int main() {
                 printf("Ano: ");
                 scanf("%d", &anos[total]);
 
-                // VALIDAR POR ANO
+                // Validacao do ano
                 while (anos[total] < 1886 ||
                        anos[total] > 2027) {
 
@@ -211,7 +216,7 @@ int main() {
 
                 if (posicao != -1) {
 
-                    // DESLOCAMENTO DOS CADASTROS POR UMA POSIÇÃO
+                    // Desloca os cadastros uma posicao
                     for (i = posicao; i < total - 1; i++) {
 
                         strcpy(placas[i], placas[i + 1]);
@@ -274,7 +279,7 @@ int main() {
             default:
 
                 printf("\nOpcao invalida!\n");
-        }//ATIVIDADE
+        }
 
     } while (opcao != 0);
 
